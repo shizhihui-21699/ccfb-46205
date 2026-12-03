@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/ExecutionDistribution.Core/ExecutionDistribution.Core.csproj" />
+  <Project Path="src/ExecutionDistribution.Api/ExecutionDistribution.Api.csproj" />
+  <Project Path="tests/ExecutionDistribution.Tests/ExecutionDistribution.Tests.csproj" />
+</Solution>

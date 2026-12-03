@@ -16,3 +16,15 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# .NET / C# build artifacts
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+coverage/
+*.trx
+*.coverage
+artifacts/

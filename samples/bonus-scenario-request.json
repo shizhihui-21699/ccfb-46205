@@ -1,0 +1,60 @@
+{
+  "case": {
+    "caseId": "(2026)XX执字第123号-分配方案01",
+    "debtorName": "张三（公民被执行人）",
+    "debtorKind": "naturalPerson",
+    "enterprisePath": "notApplicable",
+    "courtName": "XX市XX区人民法院执行局",
+    "grossProceeds": 560000.00,
+    "costs": [
+      { "costId": "COST-APPRAISAL", "category": "appraisalFee", "amount": 40000.00, "description": "涉案房产评估费（XX评报字〔2026〕第08号）" },
+      { "costId": "COST-AUCTION", "category": "auctionAuxiliaryFee", "amount": 20000.00, "description": "网络司法拍卖辅助服务费" }
+    ],
+    "creditors": [
+      {
+        "creditorId": "F",
+        "creditorName": "首封债权人：李某某（民间借贷，(2025)XX民初456号）",
+        "kind": "ordinary",
+        "claimAmount": 100000.00,
+        "hasExecutionTitle": true,
+        "titleDocumentNo": "(2025)XX民初456号",
+        "seizure": { "seizureOrder": 1, "seizureTime": "2024-01-10T00:00:00+08:00", "isFirstSeal": true, "seizureCourt": "XX区人民法院", "seizureRulingNo": "(2024)XX执保12号" }
+      },
+      {
+        "creditorId": "A",
+        "creditorName": "普通债权人：乙供应商（货款，(2025)XX民初789号）",
+        "kind": "ordinary",
+        "claimAmount": 300000.00,
+        "hasExecutionTitle": true,
+        "titleDocumentNo": "(2025)XX民初789号",
+        "seizure": { "seizureOrder": 2, "seizureTime": "2024-02-01T00:00:00+08:00" }
+      },
+      {
+        "creditorId": "B",
+        "creditorName": "普通债权人：丙银行信用卡中心（(2025)XX执恢12号）",
+        "kind": "ordinary",
+        "claimAmount": 600000.00,
+        "hasExecutionTitle": true,
+        "titleDocumentNo": "(2025)XX执恢12号",
+        "seizure": { "seizureOrder": 3, "seizureTime": "2024-02-15T00:00:00+08:00" }
+      }
+    ],
+    "objections": [
+      {
+        "objectionId": "OBJ-001",
+        "objectorCreditorId": "A",
+        "targetCreditorId": "F",
+        "disputedAmount": 10000.00,
+        "reason": "异议人认为首封债权人20%多分缺乏依据，对该10,000元多分款项提出书面异议，请求提存。",
+        "filedAt": "2026-03-01T10:00:00+08:00"
+      }
+    ]
+  },
+  "options": {
+    "enableFirstSeizureBonus": true,
+    "firstSeizureBonusRate": 0.20,
+    "firstSeizureBonusMaxAmount": null,
+    "applyBonusToAllContributors": true,
+    "escrowAgency": "XX区人民法院执行款专户（提存）"
+  }
+}
